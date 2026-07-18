@@ -1,0 +1,28 @@
+{
+  "name": "product-research-kit",
+  "version": "0.1.0",
+  "description": "One command to install the /product-research Claude Code skill (and, optionally, a private source-linked knowledge base) into ~/.claude or a project.",
+  "bin": {
+    "product-research-kit": "bin/cli.js",
+    "prkit": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude",
+    "agent-skill",
+    "skill",
+    "product-research",
+    "product-management",
+    "discovery",
+    "mvp"
+  ]
+}
