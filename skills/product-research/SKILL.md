@@ -32,15 +32,22 @@ Let **KB** = the knowledge dir: use `.claude/knowledge` if it exists in the curr
   never invent a figure. Prefer archived snapshots for *framework/method* claims; prefer live search for
   *time-sensitive* facts (prices, market size, competitor state).
 
-## 3. Coherence rule
-- On any fact mismatch or broken coherence between parts of the analysis, **re-audit the whole cycle**,
-  not just the local spot.
+## 3. Coherence rule (chain audit)
+- A refuted hypothesis proves **at least one premise above it is false — not which one, not all**.
+  Follow `<KB>/methods/chain-audit.md`: freeze the verdict, list the hypothesis's `prereqs` as suspects,
+  run a cheap diagnostic per suspect, then **reopen everything below the culprit** and nothing else.
+  Restarting from the idea is the worst case (culprit = the idea), never the reflex.
+- PMF is a composite: register it with `prereqs: [value, segment, channel, price, cost]` and decompose
+  the symptom (low WTP / churn → value; CAC > LTV → channel or segment; COGS → business model, value holds).
+- Every hypothesis is registered with `if_refuted_weakens: [...]` **before** it is tested.
 
 ## 4. Output
 - State which stage(s) you ran and why.
 - Give the finding + the decision lens: **GO / PIVOT / KILL**, or the riskiest assumption to test next.
 - **Cite every external fact inline** (source + date); list the handbook sections and KB sources you used.
 - End with the **single cheapest next test**.
+- Record, don't narrate: hypotheses, interviews, competitors and experiments each go into their own
+  frontmatter artifact (softschema / `experiment-loop` contracts) so summaries are generated, not rewritten.
 
 ---
 Now run product research on: **$ARGUMENTS**
